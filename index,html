@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Degenio - The True Degen Token</title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      background: black;
+      color: lime;
+      font-family: "Comic Sans MS", cursive;
+      text-align: center;
+    }
+    h1 {
+      font-size: 48px;
+      text-shadow: 2px 2px red;
+    }
+    .blink {
+      animation: blink 0.5s infinite alternate;
+    }
+    @keyframes blink {
+      from { color: yellow; }
+      to { color: red; }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="blink">🚀 Degenio Token 🚀</h1>
+  <p>The most useless, most powerful, most degen coin on the planet.</p>
+  <h2>How to Buy:</h2>
+  <ol>
+    <li>Download Phantom Wallet</li>
+    <li>Get some SOL</li>
+    <li>Swap for $DEGENIO</li>
+  </ol>
+  <h2>Capitalization Challenges:</h2>
+  <ul>
+    <li>$10k – Egg on head</li>
+    <li>$50k – Tequila shot</li>
+    <li>$100k – Full tequila bottle</li>
+    <li>$250k – Spicy ramen</li>
+    <li>$500k – Nails standing</li>
+    <li>$1M – Tattoo forever</li>
+  </ul>
+  <p>Join the cult. Be degen. Buy $DEGENIO.</p>
+</body>
+</html>
